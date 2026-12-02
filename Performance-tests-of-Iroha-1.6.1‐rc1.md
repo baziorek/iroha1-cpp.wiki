@@ -1,6 +1,10 @@
 Tests of tag: https://github.com/baziorek/iroha1-cpp/releases/tag/1.6.1-rc1
 Tests should be similar to official tests of Iroha 1.3.0: https://lf-hyperledger.atlassian.net/wiki/spaces/iroha/pages/21017946/Release+1.3.0
 
+> **Follow-up:** [Performance tests RocksDB vs PostgreSQL](Performance-tests-RocksDB-vs-PostgreSQL) — same
+> workload re-run with the official 1.3.0 baseline config, on RocksDB
+> **and** PostgreSQL (untuned + tuned) at 2/4/7 nodes.
+
 ---
 
 # Iroha 1 — consensus parameter sweep
